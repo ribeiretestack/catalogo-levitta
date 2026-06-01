@@ -1,15 +1,15 @@
 # Catálogo Levittá
 
-Projeto de catálogo digital estático desenvolvido para a marca Levittá. O foco do projeto foi a criação de uma interface limpa, com design focado em estética (UI), tipografia harmoniosa e layout estruturado para ser uma versão digital de um flyer promocional.
+Catálogo digital estático em formato de flyer promocional, construído inicialmente no CodePen e agora versionado no GitHub. O objetivo deste projeto foi traduzir a identidade visual da marca para um formato de visualização digital elegante, utilizando uma paleta de cores baseada em creme e dourado.
 
-## Tecnologias Utilizadas
-* **HTML5**: Estruturação semântica do conteúdo.
-* **CSS3**: Estilização, layout e responsividade.
-* **Fontes**: Google Fonts (Montserrat e Great Vibes).
+## 🚀 Sobre o Projeto
+Este repositório foca 100% na estética, diagramação e hierarquia tipográfica. Trata-se de um projeto de interface (UI) puramente visual e estático, construído para atuar como um material promocional (flyer digital). Não possui scripts de interação ou back-end, priorizando apenas a apresentação limpa do conteúdo.
 
-## Visualização
-Você pode visualizar o catálogo online através deste link: 
-[https://github.com/ribeiretestack]
+## 🛠️ Tecnologias Utilizadas
+* **HTML5:** Estruturação semântica das páginas e do conteúdo.
+* **CSS3:** Estilização de layout, regras de diagramação (incluindo ajustes para formato A5) e fidelidade visual.
+* **Google Fonts:** Utilização das famílias tipográficas *Montserrat* e *Great Vibes* para refinamento estético.
 
-## Sobre
-Este é um projeto de interface (UI) puramente visual, sem funcionalidades de interação ou back-end, priorizando a apresentação do conteúdo de forma elegante.
+## 🔗 Visualização (Live Preview)
+Você pode visualizar o catálogo renderizado diretamente no navegador através do GitHub Pages:
+👉 [Acessar Catálogo Levittá](https://github.com/ribeiretestack)
